@@ -1,0 +1,22 @@
+{
+  "name": "space-out-of-control",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Space Out of Control - head-to-head starship fleet battles (three.js)",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "balance": "node tools/balance.mjs",
+    "serve": "python3 tools/serve.py --directory dist --port 8765",
+    "deploy": "node tools/deploy.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

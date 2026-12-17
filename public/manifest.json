@@ -1,0 +1,15 @@
+{
+  "name": "Space Out of Control",
+  "short_name": "Space Out",
+  "description": "Fleet-vs-fleet starship duels",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#010208",
+  "theme_color": "#010208",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
