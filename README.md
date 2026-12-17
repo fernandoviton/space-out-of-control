@@ -84,3 +84,7 @@ Code layout (`src/`):
 Add `?touch=1` or `?touch=0` to the URL to force touch or desktop mode when testing.
 
 Everything (models, textures, sounds) is generated procedurally. There are no external assets.
+
+## License
+
+[MIT](LICENSE). The game uses [three.js](https://threejs.org/) (also MIT); its license notice is kept in the built files.
