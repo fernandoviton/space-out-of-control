@@ -3,6 +3,7 @@
 **Version:** 1.6 (touch and mobile support, full-screen handling, phone camera and HUD fixes, quieter battle background, secret computer fleet, new name; build of 2026-12-16)
 **Name:** Space Out of Control (repo `space-out-of-control`). Called "Nova Melee" during development; renamed in 1.6. The name covers the whole game, so later modes beyond melee can sit under it.
 **Status:** Implemented and playable
+**License:** MIT (see `LICENSE`)
 **Platforms:**
 - iPad and iPhone (touch, 1 player vs computer)
 - Desktop browsers (keyboard, 1 or 2 players)

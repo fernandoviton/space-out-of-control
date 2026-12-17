@@ -15,7 +15,7 @@ const result = await build({
   sourcemap: dev ? 'inline' : false,
   target: 'es2020',
   write: false,
-  legalComments: 'none',
+  legalComments: 'eof', // keep the libraries' license notices (three.js is MIT) at the end of the bundle
 });
 const js = result.outputFiles[0].text;
 writeFileSync('dist/main.js', js);
